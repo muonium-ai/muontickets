@@ -3,6 +3,8 @@ file based ticketing system for agents, resides under the tickets folder
 
 ## Install
 
+The Python CLI requires Python 3.15.3 or later. For development, run `uv sync --locked` from the repository root. The `.python-version` file pins development and CI to Python 3.15.3.
+
 Recommended for product/application repos: install MuonTickets as a git submodule.
 
 ```bash

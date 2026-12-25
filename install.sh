@@ -115,7 +115,7 @@ scaffold_pyproject() {
 [project]
 name = "my-project"
 version = "0.1.0"
-requires-python = ">=3.10"
+requires-python = ">=3.15.3"
 dependencies = [
   "pyyaml>=6.0",
 ]

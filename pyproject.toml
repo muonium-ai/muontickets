@@ -3,7 +3,7 @@ name = "muontickets"
 dynamic = ["version"]
 description = "Git-native, file-based ticketing system for agent swarms"
 readme = "docs/README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.15.3"
 dependencies = [
   "pyyaml>=6.0",
 ]
